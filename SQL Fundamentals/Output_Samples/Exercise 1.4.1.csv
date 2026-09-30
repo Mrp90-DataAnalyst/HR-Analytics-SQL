@@ -1,0 +1,6 @@
+department_id,department_name,Active_Emp,Avg_Salary,Tot_Payroll,budget,Budget_Remaining,Budget_Status
+D001,Engineering,5,94000.00,470000,2500000,2030000,"Within Budget"
+D003,Finance,4,90250.00,361000,800000,439000,"Within Budget"
+D002,Sales,3,91666.67,275000,1800000,1525000,"Within Budget"
+D005,Marketing,3,85000.00,255000,600000,345000,"Within Budget"
+D004,HR,3,78333.33,235000,400000,165000,"Within Budget"

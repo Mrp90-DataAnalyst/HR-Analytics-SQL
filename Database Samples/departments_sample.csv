@@ -1,0 +1,6 @@
+department_id,department_name,budget,location,established_date,headcount_target
+D001,Engineering,2500000,San Francisco,2010-01-01,18
+D002,Sales,1800000,New York,2012-05-15,15
+D003,Finance,800000,San Francisco,2010-06-01,8
+D004,HR,400000,San Francisco,2014-03-20,5
+D005,Marketing,600000,New York,2013-08-10,7

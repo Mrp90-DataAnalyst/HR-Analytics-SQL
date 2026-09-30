@@ -1,0 +1,12 @@
+manager_name,department,Direct_reports,Avg_DR_Salary,Team_Payroll
+"Michael Davis",Finance,5,116400.00,582000
+"Sarah Ahmed",Engineering,3,81666.67,245000
+Unassigned,NULL,1,150000.00,150000
+"William Anderson",Finance,2,64500.00,129000
+"Robert Garcia",Engineering,1,95000.00,95000
+"Angela Thomas",Sales,1,80000.00,80000
+"Christopher Moore",Marketing,1,76000.00,76000
+"Jennifer Taylor",HR,1,72000.00,72000
+"Maria Silva",HR,1,58000.00,58000
+"David Brown",Sales,1,55000.00,55000
+"Lisa Martinez",Marketing,1,54000.00,54000

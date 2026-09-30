@@ -1,0 +1,21 @@
+employee_id,first_name,last_name,email,department,job_title,hire_date,salary,manager_id,status
+E001,Sarah,Ahmed,sarah.ahmed@company.com,Engineering,Senior Developer,2018-03-15,95000,E010,Active
+E002,James,Chen,james.chen@company.com,Engineering,Junior Developer,2021-06-01,65000,E001,Active
+E003,Maria,Silva,maria.silva@company.com,HR,HR Manager,2019-01-10,72000,E011,Active
+E004,Alex,Johnson,,Finance,Finance Analyst,2020-11-22,68000,E012,Active
+E005,Priya,Patel,priya.patel@company.com,Engineering,DevOps Engineer,2017-08-05,88000,E001,Active
+E006,David,Brown,david.brown@company.com,Sales,Sales Manager,2015-05-11,80000,E013,Active
+E007,Emma,Wilson,emma.wilson@company.com,Sales,Sales Executive,2022-02-14,55000,E006,Active
+E008,Michael,Davis,michael.davis@company.com,Finance,CFO,2010-01-20,150000,,Active
+E009,Lisa,Martinez,lisa.martinez@company.com,Marketing,Marketing Manager,2018-07-30,76000,E014,Active
+E010,Robert,Garcia,robert.garcia@company.com,Engineering,VP Engineering,2012-04-05,130000,E008,Active
+E011,Jennifer,Taylor,jennifer.taylor@company.com,HR,HR Director,2014-09-12,105000,E008,Active
+E012,William,Anderson,william.anderson@company.com,Finance,Senior Analyst,2016-12-01,82000,E008,Active
+E013,Angela,Thomas,angela.thomas@company.com,Sales,VP Sales,2011-10-17,140000,E008,Active
+E014,Christopher,Moore,christopher.moore@company.com,Marketing,Chief Marketing Officer,2013-06-08,125000,E008,Active
+E015,Rachel,Jackson,rachel.jackson@company.com,HR,Recruiter,2021-09-20,58000,E003,Active
+E016,Daniel,White,daniel.white@company.com,Engineering,QA Engineer,2022-01-10,62000,E001,Inactive
+E017,Jessica,Harris,jessica.harris@company.com,Finance,Junior Analyst,,61000,E012,Active
+E018,Kevin,Martin,kevin.martin@company.com,Marketing,Content Specialist,2020-03-16,54000,E009,Active
+E019,Patricia,Thompson,patricia.thompson@company.com,Sales,Sales Executive,2019-11-05,59000,E006,Inactive
+E020,Thomas,Garcia,thomas.garcia@company.com,Engineering,Senior Developer,2017-02-13,92000,E001,Active

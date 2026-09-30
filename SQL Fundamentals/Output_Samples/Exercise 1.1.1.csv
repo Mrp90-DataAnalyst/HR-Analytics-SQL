@@ -1,0 +1,6 @@
+employee_id,full_name,department,salary,job_title
+E010,"Robert Garcia",Engineering,130000,"VP Engineering"
+E001,"Sarah Ahmed",Engineering,95000,"Senior Developer"
+E020,"Thomas Garcia",Engineering,92000,"Senior Developer"
+E005,"Priya Patel",Engineering,88000,"DevOps Engineer"
+E002,"James Chen",Engineering,65000,"Junior Developer"
