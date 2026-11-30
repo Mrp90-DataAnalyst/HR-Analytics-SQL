@@ -25,9 +25,9 @@ MySQL practice project applying SQL to HR and payroll data. Part 1 of a
 | 1.4 | <Combining Select, Join, and Aggregation> | ✅ Complete|
 
 \## PHASE 2: ADVANCED SQL
-| 2.1 | <Window Functions & Ranking> | ⏳ Next |
+| 2.1 | <Window Functions & Ranking> | ✅ Complete |
 
-| 2.2 | <Common Table Expressions (CTEs)> | ⏳ Next |
+| 2.2 | <Common Table Expressions (CTEs)> | ✅ Complete |
 
 | 2.3 | <Data Cleansing & Validation Queries> | ⏳ Next |
 
